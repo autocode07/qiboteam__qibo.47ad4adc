@@ -384,7 +384,7 @@ class NumpyBackend(abstract.AbstractBackend):
         self.np.testing.assert_allclose(value, target, rtol=rtol, atol=atol)
 
 
-class JITCustomBackend(NumpyBackend): # pragma: no cover
+class JITCustomBackend(): # pragma: no cover
 
     description = "Uses custom operators based on numba.jit for CPU and " \
                   "custom CUDA kernels loaded with cupy GPU."
