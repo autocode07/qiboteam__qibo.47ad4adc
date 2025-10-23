@@ -156,6 +156,7 @@ class NumpyBackend(abstract.AbstractBackend):
         return self.backend.kron(x, y)
 
     def einsum(self, *args):
+        """TODO: Implement this function"""
         return self.backend.einsum(*args)
 
     def tensordot(self, x, y, axes=None):
