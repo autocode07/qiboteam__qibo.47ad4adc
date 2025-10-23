@@ -45,11 +45,10 @@ class NumpyBackend(abstract.AbstractBackend):
         return re + 1j * img
 
     def cast(self, x, dtype='DTYPECPX'):
+        """TODO: Implement this function"""
         if isinstance(dtype, str):
             dtype = self.dtypes(dtype)
-        if isinstance(x, self.backend.ndarray):
-            return x.astype(dtype)
-        return self.backend.array(x, dtype=dtype)
+        return self.backend.asarray(x).astype(dtype)
 
     def diag(self, x, dtype='DTYPECPX'):
         if isinstance(dtype, str):
